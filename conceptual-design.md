@@ -1,0 +1,66 @@
+# Problem Definition
+
+Design a device which draws the given pattern on a paper. The device should be remote controlled. The device should be portable and efficient. The device should be user friendly and the cost should not exceed Rs 4000. The device should not weigh more than 1kg and it should complete each given task within 3 minutes. The device should have a power back-up to run. The end of the process should be indicated to the user.
+
+## Write Use-case diagram to represent the above system
+
+![use case diagram](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/27#issue-362969352)
+
+## Functional Structure
+
+| Use Case | Sub function list |
+ | -- | ---- |
+|initiation | 1. Switch on the device | 
+|            | 2. Switch off the device |
+| Communication | 1.Enter the design |
+|                |2.Movement of the device |
+|                | 3.Indicate the end of process |
+| Loading process | 1.Insert the paper |
+|                  | 2.Sense the paper |
+|                  | 3.Start the process of drawing |
+
+## List the Inputs, Outputs of the system and represent black box model.
+
+| Input | Output |
+|-------|---------|
+| Energy(power) | Work |
+| Data(pattern) | Drawing |
+| Material(paper) | Paper |
+
+## Black Box
+
+![blackbox](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/28#issue-362969516)
+
+## Glass box representation of the above system
+
+![glassbox](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/29#issue-362969875)
+
+## Complete the morphological chart by exploring the other alternative means of achieving the subfunctions.
+
+![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/30#issue-362970155)
+
+## Conceptual Models
+
+## Concept 1.
+
+Mcar drawbot
+
+![mcar1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/31#issue-362970952)
+
+![mcar2](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/32#issue-362971085)
+
+Mcar is a three or two wheeled robot which contains two stepper motor drive wheels & ball caster wheel. It can draw its own movement tracks on flat surface. Installing a chalk instead of a pen, it can draw on the floor.
+
+## Concept 2.
+
+Mscara drawbot.
+
+![mscara](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/33#issue-362971282)
+
+Mscara is a SCARA (selective compliance articulated robot arm) driven by stepper motors. Adding a pen on mscara, it can draw pictures on a flat surface. You can also turn mscara into a desktop laser engraver replacing the pen with a laser diode.  
+
+## Concept 3.
+
+Mspider drawbot.
+
+
