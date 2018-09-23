@@ -71,4 +71,9 @@ Mspider is a drawing robot which can draw on a wall or on a white board. Two ste
 
 Artbot
 
+![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/35#issue-362972074)
+
+Artbot is a flexible programmable drawing machine. Control over its procedural action is exclusively exposed through its tactile hardware interface. It includes both an open source hardware device and an open source software API.
+
+
 
