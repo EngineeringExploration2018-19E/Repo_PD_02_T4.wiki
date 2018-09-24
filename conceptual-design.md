@@ -4,7 +4,8 @@ Design a device which draws the given pattern on a paper. The device should be r
 
 ## Write Use-case diagram to represent the above system
 
-![use case diagram](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/27#issue-362969352)
+      
+   ![use case]( https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/usecase.PNG?raw=true)
 
 ## Functional Structure
 
@@ -28,26 +29,23 @@ Design a device which draws the given pattern on a paper. The device should be r
 | Material(paper) | Paper |
 
 ## Black Box
-
-![blackbox](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/28#issue-362969516)
+![black box](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/blackbox.PNG?raw=true)
 
 ## Glass box representation of the above system
 
-![glassbox](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/29#issue-362969875)
+![glass box](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/IMG_20180923_235556.jpg?raw=true)
 
 ## Complete the morphological chart by exploring the other alternative means of achieving the subfunctions.
 
-![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/30#issue-362970155)
+![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/means.PNG?raw=true)
 
 ## Conceptual Models
 
 ## Concept 1.
 
 Mcar drawbot
-
-![mcar1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/31#issue-362970952)
-
-![mcar2](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/32#issue-362971085)
+![mcar1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mcar1.PNG?raw=true)
+![mcar2](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mcar2.PNG?raw=true)
 
 Mcar is a three or two wheeled robot which contains two stepper motor drive wheels & ball caster wheel. It can draw its own movement tracks on flat surface. Installing a chalk instead of a pen, it can draw on the floor.
 
@@ -55,7 +53,7 @@ Mcar is a three or two wheeled robot which contains two stepper motor drive whee
 
 Mscara drawbot.
 
-![mscara](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/33#issue-362971282)
+![mscara](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mscara1.PNG?raw=true)
 
 Mscara is a SCARA (selective compliance articulated robot arm) driven by stepper motors. Adding a pen on mscara, it can draw pictures on a flat surface. You can also turn mscara into a desktop laser engraver replacing the pen with a laser diode.  
 
@@ -63,7 +61,7 @@ Mscara is a SCARA (selective compliance articulated robot arm) driven by stepper
 
 Mspider drawbot.
 
-![mspider](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/34#issue-362971568)
+![mspider](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mspider1.PNG?raw=true)
 
 Mspider is a drawing robot which can draw on a wall or on a white board. Two stepper motors control the movement of mspider through strings. Theoretically, its drawing range can be expanded by increasing the length of the string.    
 
@@ -71,7 +69,7 @@ Mspider is a drawing robot which can draw on a wall or on a white board. Two ste
 
 Artbot
 
-![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/issues/35#issue-362972074)
+![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/artbot1.PNG?raw=true)
 
 Artbot is a flexible programmable drawing machine. Control over its procedural action is exclusively exposed through its tactile hardware interface. It includes both an open source hardware device and an open source software API.
 
