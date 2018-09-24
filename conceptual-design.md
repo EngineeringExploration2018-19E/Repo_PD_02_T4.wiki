@@ -44,8 +44,7 @@ Design a device which draws the given pattern on a paper. The device should be r
 ## Concept 1.
 
 Mcar drawbot
-![mcar1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mcar1.PNG?raw=true)
-![mcar2](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mcar2.PNG?raw=true)
+![Mcar](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/conceptdesign%20mcar.png?raw=true)
 
 Mcar is a three or two wheeled robot which contains two stepper motor drive wheels & ball caster wheel. It can draw its own movement tracks on flat surface. Installing a chalk instead of a pen, it can draw on the floor.
 
@@ -53,7 +52,7 @@ Mcar is a three or two wheeled robot which contains two stepper motor drive whee
 
 Mscara drawbot.
 
-![mscara](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mscara1.PNG?raw=true)
+![Mscara](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/concept%20design%20%20mscara.png?raw=true)
 
 Mscara is a SCARA (selective compliance articulated robot arm) driven by stepper motors. Adding a pen on mscara, it can draw pictures on a flat surface. You can also turn mscara into a desktop laser engraver replacing the pen with a laser diode.  
 
@@ -61,7 +60,7 @@ Mscara is a SCARA (selective compliance articulated robot arm) driven by stepper
 
 Mspider drawbot.
 
-![mspider](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mspider1.PNG?raw=true)
+![Mspider](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/concept%20desgin%20mspider.png?raw=true)
 
 Mspider is a drawing robot which can draw on a wall or on a white board. Two stepper motors control the movement of mspider through strings. Theoretically, its drawing range can be expanded by increasing the length of the string.    
 
@@ -69,7 +68,7 @@ Mspider is a drawing robot which can draw on a wall or on a white board. Two ste
 
 Artbot
 
-![artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/artbot1.PNG?raw=true)
+![Artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/concept%20desgin%20art%20bot.png?raw=true)
 
 Artbot is a flexible programmable drawing machine. Control over its procedural action is exclusively exposed through its tactile hardware interface. It includes both an open source hardware device and an open source software API.
 
