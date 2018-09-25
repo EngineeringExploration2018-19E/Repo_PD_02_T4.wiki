@@ -33,11 +33,13 @@ Design a device which draws the given pattern on a paper. The device should be r
 
 ## Glass box representation of the above system
 
+![glass box](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/Screenshot_2018-09-25-15-49-09.jpg?raw=true)
+
 
 
 ## Complete the morphological chart by exploring the other alternative means of achieving the subfunctions.
 
-![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/means.PNG?raw=true)
+![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mean_new.PNG?raw=true)
 
 ## Conceptual Models
 
