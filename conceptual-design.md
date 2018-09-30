@@ -12,7 +12,6 @@ Design a device which draws the given pattern on a paper. The device should be r
 | Use Case | Sub function list |
  | -- | ---- |
 |initiation | 1. Switch on the device | 
-|            | 2. Switch off the device |
 | Communication | 1.Enter the design |
 |                |2.Movement of the device |
 |                | 3.Indicate the end of process |
