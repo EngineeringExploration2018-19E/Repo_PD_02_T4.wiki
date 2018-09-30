@@ -14,7 +14,6 @@ Design a device which draws the given pattern on a paper. The device should be r
 |initiation | 1. Switch on the device | 
 | Communication | 1.Enter the design |
 |                |2.Movement of the device |
-|                | 3.Indicate the end of process |
 | Loading process | 1.Insert the paper |
 |                  | 2.Sense the paper |
 |                  | 3.Start the process of drawing |
