@@ -39,7 +39,7 @@ Design a device which draws the given pattern on a paper. The device should be r
 
 ## Complete the morphological chart by exploring the other alternative means of achieving the subfunctions.
 
-![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/mean_new.PNG?raw=true)
+![means](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/IMG_20180930_220110.jpg?raw=true)
 
 ## Conceptual Models
 
