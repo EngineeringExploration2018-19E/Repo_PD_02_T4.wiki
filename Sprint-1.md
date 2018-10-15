@@ -1,7 +1,6 @@
 # Bill of materials
 
-![bill of materials](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/BOM.jpg?raw=true)
-
+![Bill of Materials](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/BOM_new.jpg?raw=true)
 
 ## Electronic Circuit Diagram
 
