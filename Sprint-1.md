@@ -4,11 +4,9 @@
 
 
 ## Electronic Circuit Diagram
-![Circuit 1](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/s1_circuit1.jpg?raw=true)
 
-![Circuit 2](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/s1_circuit2.jpg?raw=true)
-
+![circuit diagram](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/sprint%201.v.PNG?raw=true)
 
 ## Flowchart
 
-![flowchart](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/flowchart.jpg?raw=true)
+![flowchart](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/s1_flowchart.jpg?raw=true)
