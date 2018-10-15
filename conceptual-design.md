@@ -66,9 +66,9 @@ Mspider is a drawing robot which can draw on a wall or on a white board. Two ste
 
 ## Concept 4.
 
-xy-Plotter
+4xi drawbot
 
-![Artbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/concept%20desgin%20art%20bot.png?raw=true)
+![4xidrawbot](https://github.com/EngineeringExploration2018-19E/plane-drawing-robot/blob/master/4xidrawbot.jpg?raw=true)
 
 An x-y plotter that operates in two area of motion('x" and "y") in order to draw continuous vector graphics. The term was used to differentiate it from standard plotters which had control only the y axis and the x axis being continuously fed to provide a plot of some variable with time.
 
